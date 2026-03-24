@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Grade Table</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+        }
+
+        header {
+            background: #001f3f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .logo {
+            width: 90px;
+            display: block;
+            margin: 0 auto 10px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        table {
+            width: 95%;
+            margin: auto;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        thead {
+            background: #0074D9;
+            color: white;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+            border: 1px solid #ccc;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+
+        tbody td:first-child {
+            font-weight: bold;
+        }
+
+        tfoot {
+            background: #001f3f;
+            color: white;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 20px;
+            background: #001f3f;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="cpclogo.png.png" class="logo">
+    <h1>COLLEGE STUDENT GRADES</h1>
+</header>
+
+<main>
+
+    <h2>STUDENT FINAL GRADES</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>NAME</th>
+                <th>PURCOM</th>
+                <th>PATHFIT</th>
+                <th>NSTP</th>
+                <th>HISTORY</th>
+                <th>FILIPINO</th>
+                <th>DISCRETE</th>
+                <th>WEB DEV</th>
+                <th>PROG 2</th>
+                <th>AVERAGE</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>RICARDO TURA</td>
+                <td>1.5</td><td>1.0</td><td>1.5</td><td>2.0</td>
+                <td>1.5</td><td>2.0</td><td>1.0</td><td>1.0</td>
+                <td><b>1.44</b></td>
+            </tr>
+
+            <tr>
+                <td>ERICKJAMES LUMA</td>
+                <td>1.0</td><td>1.0</td><td>1.5</td><td>1.5</td>
+                <td>1.0</td><td>1.5</td><td>1.0</td><td>1.0</td>
+                <td><b>1.19</b></td>
+            </tr>
+
+            <tr>
+                <td>JAYNIEL LUCION</td>
+                <td>2.0</td><td>1.5</td><td>2.0</td><td>2.0</td>
+                <td>1.5</td><td>2.0</td><td>1.5</td><td>1.5</td>
+                <td><b>1.75</b></td>
+            </tr>
+
+            <tr>
+                <td>JERLITO LABARES</td>
+                <td>1.5</td><td>1.0</td><td>1.5</td><td>1.5</td>
+                <td>1.5</td><td>1.5</td><td>1.0</td><td>1.0</td>
+                <td><b>1.31</b></td>
+            </tr>
+
+            <tr>
+                <td>GIAN CARL TAMPARONG</td>
+                <td>1.5</td><td>1.5</td><td>1.5</td><td>2.0</td>
+                <td>1.5</td><td>1.5</td><td>1.0</td><td>1.5</td>
+                <td><b>1.56</b></td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="10">AVERAGE PER STUDENT COMPUTED</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</main>
+
+<footer>
+    2026 COLLEGE GRADE SYSTEM
+</footer>
+
+</body>
+</html>
